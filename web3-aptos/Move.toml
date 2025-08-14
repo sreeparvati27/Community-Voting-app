@@ -1,0 +1,15 @@
+[package]
+name = "Community-Voting-App"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule='0x7363649869fda23967fa5465f82bba66bcff9ebd25f5f337f02d06faddf592d5'
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
