@@ -24,7 +24,8 @@ The goal is to give communities a fair and transparent way to vote without depen
 
   * `create_vote` → Start a new vote with a topic.
   * `cast_vote` → Vote Yes or No on an existing topic.
-* **Contract Address:** `0xYOUR_CONTRACT_ADDRESS_HERE`
+* **Contract Address:** `0x332797b2ad2690763d42045d32c39f22b104b5ee7f20ab55a46ca2c56ffd06d3`
+<img width="1920" height="1008" alt="image" src="https://github.com/user-attachments/assets/f1c3b358-9e7f-47b2-a2eb-c3594413a6c8" />
 
 ---
 
